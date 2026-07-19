@@ -1,0 +1,9 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/RulePattern.Application/RulePattern.Application.csproj" />
+    <Project Path="src/RulePattern.Domain/RulePattern.Domain.csproj" />
+  </Folder>
+  <Folder Name="/tests/">
+    <Project Path="tests/RulePattern.UnitTests/RulePattern.UnitTests.csproj" />
+  </Folder>
+</Solution>
